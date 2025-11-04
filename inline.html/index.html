@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS: External vs Internal vs Inline</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    p {
+      color: green;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS: External vs Internal vs Inline</h2>
+
+  <p style="color: red;">This text is styled with Inline CSS.</p>
+  <p>This text is styled with Internal CSS.</p>
+  <p class="external">This text is styled with External CSS.</p>
+
+  <h3>Specificity Showdown (Who wins?)</h3>
+  <ul>
+    <li>External CSS → Green</li>
+    <li>Internal CSS → Blue</li>
+    <li>Inline CSS → Red (Wins!)</li>
+  </ul>
+</body>
+</html>
